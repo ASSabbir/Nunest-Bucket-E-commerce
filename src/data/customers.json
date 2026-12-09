@@ -1,0 +1,44 @@
+[
+ {
+  "id": "cus-001",
+  "name": "Demo Customer",
+  "phone": "01700000000",
+  "addresses": [],
+  "createdAt": "2026-11-01"
+ },
+ {
+  "id": "cus-002",
+  "name": "Nusrat Jahan",
+  "phone": "01711000001",
+  "addresses": [],
+  "createdAt": "2026-11-02"
+ },
+ {
+  "id": "cus-003",
+  "name": "Tanvir Ahmed",
+  "phone": "01811000002",
+  "addresses": [],
+  "createdAt": "2026-11-03"
+ },
+ {
+  "id": "cus-004",
+  "name": "Farhana Khan",
+  "phone": "01911000003",
+  "addresses": [],
+  "createdAt": "2026-11-04"
+ },
+ {
+  "id": "cus-005",
+  "name": "Imran Sarker",
+  "phone": "01611000004",
+  "addresses": [],
+  "createdAt": "2026-11-05"
+ },
+ {
+  "id": "cus-006",
+  "name": "Sadia Rahman",
+  "phone": "01511000005",
+  "addresses": [],
+  "createdAt": "2026-11-06"
+ }
+]

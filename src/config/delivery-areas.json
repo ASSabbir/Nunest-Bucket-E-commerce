@@ -1,0 +1,38 @@
+{
+ "_note": "Keys are \"<districtId>/<upazilaId>\". Anything not listed here is charged as Outside Dhaka. Ask the client to confirm dhaka_suburban, then edit this file only.",
+ "inside_dhaka": [
+  "dhaka/dhanmondi",
+  "dhaka/mohammadpur",
+  "dhaka/mirpur",
+  "dhaka/uttara",
+  "dhaka/gulshan",
+  "dhaka/banani",
+  "dhaka/motijheel",
+  "dhaka/tejgaon",
+  "dhaka/pallabi",
+  "dhaka/khilgaon",
+  "dhaka/badda",
+  "dhaka/rampura",
+  "dhaka/kafrul",
+  "dhaka/demra",
+  "dhaka/jatrabari",
+  "dhaka/lalbagh",
+  "dhaka/sutrapur",
+  "dhaka/hazaribagh",
+  "dhaka/kotwali",
+  "dhaka/shahbagh",
+  "dhaka/ramna",
+  "dhaka/cantonment",
+  "dhaka/bangshal",
+  "dhaka/adabor",
+  "dhaka/sabujbagh"
+ ],
+ "dhaka_suburban": [
+  "dhaka/savar",
+  "dhaka/keraniganj",
+  "dhaka/dhamrai",
+  "gazipur/tongi",
+  "gazipur/gazipur-sadar",
+  "narayanganj/narayanganj-sadar"
+ ]
+}

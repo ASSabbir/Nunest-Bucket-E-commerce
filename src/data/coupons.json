@@ -1,0 +1,59 @@
+[
+ {
+  "id": "cpn-001",
+  "code": "WELCOME10",
+  "type": "percentage",
+  "value": 10,
+  "minimumOrder": 500,
+  "maximumDiscount": 150,
+  "usageLimit": 500,
+  "usedCount": 12,
+  "startDate": "2026-11-01",
+  "endDate": "2027-12-31",
+  "active": true
+ },
+ {
+  "id": "cpn-002",
+  "code": "SAVE100",
+  "type": "fixed",
+  "value": 100,
+  "minimumOrder": 1000,
+  "maximumDiscount": 0,
+  "usageLimit": 200,
+  "usedCount": 31,
+  "startDate": "2026-11-01",
+  "endDate": "2027-12-31",
+  "active": true
+ },
+ {
+  "id": "cpn-003",
+  "code": "SOCKS50",
+  "type": "fixed",
+  "value": 50,
+  "minimumOrder": 300,
+  "maximumDiscount": 0,
+  "usageLimit": 100,
+  "usedCount": 4,
+  "startDate": "2026-11-01",
+  "endDate": "2027-12-31",
+  "active": true,
+  "restrictions": {
+   "categoryIds": [
+    "cat-001"
+   ]
+  }
+ },
+ {
+  "id": "cpn-004",
+  "code": "OLD20",
+  "type": "percentage",
+  "value": 20,
+  "minimumOrder": 0,
+  "maximumDiscount": 300,
+  "usageLimit": 50,
+  "usedCount": 50,
+  "startDate": "2026-01-01",
+  "endDate": "2026-06-30",
+  "active": true
+ }
+]

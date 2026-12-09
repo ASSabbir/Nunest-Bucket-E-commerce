@@ -1,0 +1,27 @@
+[
+ {
+  "id": "ann-001",
+  "text": "Free delivery on selected socks",
+  "link": "/shop?freeDelivery=1",
+  "active": true,
+  "position": 1
+ },
+ {
+  "id": "ann-002",
+  "text": "Cash on delivery across Bangladesh",
+  "active": true,
+  "position": 2
+ },
+ {
+  "id": "ann-003",
+  "text": "Orders ship within one day",
+  "active": true,
+  "position": 3
+ },
+ {
+  "id": "ann-004",
+  "text": "Delivery from ৳70 inside Dhaka",
+  "active": true,
+  "position": 4
+ }
+]

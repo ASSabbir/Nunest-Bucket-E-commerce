@@ -1,0 +1,15 @@
+[
+ {
+  "id": "campaign-001",
+  "title": "Free Delivery on Selected Socks",
+  "productIds": [
+   "prod-001",
+   "prod-002",
+   "prod-005"
+  ],
+  "minimumOrderAmount": 0,
+  "startDate": "2026-12-01",
+  "endDate": "2027-06-30",
+  "active": true
+ }
+]

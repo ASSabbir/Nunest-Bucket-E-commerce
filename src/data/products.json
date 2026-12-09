@@ -1,0 +1,896 @@
+[
+ {
+  "id": "prod-001",
+  "slug": "premium-cotton-socks",
+  "name": "Premium Cotton Socks",
+  "categoryId": "cat-001",
+  "description": "Combed cotton with a soft cuff that stays up. Our everyday pair.",
+  "specifications": [
+   {
+    "label": "Material",
+    "value": "Premium blend"
+   },
+   {
+    "label": "Care",
+    "value": "Machine wash cold"
+   },
+   {
+    "label": "Origin",
+    "value": "Bangladesh"
+   }
+  ],
+  "price": 350,
+  "salePrice": 299,
+  "stock": 100,
+  "images": [
+   "art:sock:#171717:#E6E1D6",
+   "art:sock:#171717:#F1ECE2"
+  ],
+  "videos": [],
+  "variants": [
+   {
+    "name": "Size",
+    "options": [
+     "Free Size"
+    ]
+   },
+   {
+    "name": "Colour",
+    "options": [
+     "Black",
+     "Navy",
+     "Grey",
+     "Ivory"
+    ]
+   }
+  ],
+  "isFeatured": true,
+  "isBestSeller": true,
+  "isNewArrival": false,
+  "isFreeDelivery": true,
+  "status": "active",
+  "rating": 4.7,
+  "reviews": [
+   {
+    "id": "rev-1-0",
+    "author": "Nusrat J.",
+    "rating": 5,
+    "comment": "Packaging was neat and the product is solid.",
+    "date": "2026-11-02"
+   },
+   {
+    "id": "rev-1-1",
+    "author": "Rafiq H.",
+    "rating": 5,
+    "comment": "Great quality for the price.",
+    "date": "2026-11-12"
+   },
+   {
+    "id": "rev-1-2",
+    "author": "Imran S.",
+    "rating": 4,
+    "comment": "Soft and well made.",
+    "date": "2026-11-07"
+   }
+  ],
+  "sold": 420,
+  "createdAt": "2026-9-03",
+  "seo": {
+   "title": "Premium Cotton Socks | Nunest Bucket",
+   "description": "Combed cotton with a soft cuff that stays up. Our everyday pair."
+  }
+ },
+ {
+  "id": "prod-002",
+  "slug": "everyday-ankle-socks-3-pair",
+  "name": "Everyday Ankle Socks (3 Pair)",
+  "categoryId": "cat-001",
+  "description": "Three low-cut pairs for sneakers and loafers.",
+  "specifications": [
+   {
+    "label": "Material",
+    "value": "Premium blend"
+   },
+   {
+    "label": "Care",
+    "value": "Machine wash cold"
+   },
+   {
+    "label": "Origin",
+    "value": "Bangladesh"
+   }
+  ],
+  "price": 420,
+  "salePrice": 360,
+  "stock": 80,
+  "images": [
+   "art:sock:#8C8A86:#F1ECE2",
+   "art:sock:#8C8A86:#E9E3D7"
+  ],
+  "videos": [],
+  "variants": [
+   {
+    "name": "Size",
+    "options": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Colour",
+    "options": [
+     "Grey",
+     "White",
+     "Black"
+    ]
+   }
+  ],
+  "isFeatured": false,
+  "isBestSeller": true,
+  "isNewArrival": false,
+  "isFreeDelivery": true,
+  "status": "active",
+  "rating": 5.0,
+  "reviews": [
+   {
+    "id": "rev-2-0",
+    "author": "Farhana K.",
+    "rating": 5,
+    "comment": "Great quality for the price.",
+    "date": "2026-11-08"
+   },
+   {
+    "id": "rev-2-1",
+    "author": "Rafiq H.",
+    "rating": 5,
+    "comment": "Exactly as shown. Happy with it.",
+    "date": "2026-11-02"
+   }
+  ],
+  "sold": 310,
+  "createdAt": "2026-9-20",
+  "seo": {
+   "title": "Everyday Ankle Socks (3 Pair) | Nunest Bucket",
+   "description": "Three low-cut pairs for sneakers and loafers."
+  }
+ },
+ {
+  "id": "prod-003",
+  "slug": "performance-sport-socks",
+  "name": "Performance Sport Socks",
+  "categoryId": "cat-001",
+  "description": "Cushioned heel and breathable mesh for long runs.",
+  "specifications": [
+   {
+    "label": "Material",
+    "value": "Premium blend"
+   },
+   {
+    "label": "Care",
+    "value": "Machine wash cold"
+   },
+   {
+    "label": "Origin",
+    "value": "Bangladesh"
+   }
+  ],
+  "price": 390,
+  "stock": 60,
+  "images": [
+   "art:sock:#2F5D50:#E9E3D7",
+   "art:sock:#2F5D50:#EDE7DA"
+  ],
+  "videos": [],
+  "variants": [
+   {
+    "name": "Size",
+    "options": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Colour",
+    "options": [
+     "Black",
+     "White"
+    ]
+   }
+  ],
+  "isFeatured": false,
+  "isBestSeller": false,
+  "isNewArrival": true,
+  "isFreeDelivery": false,
+  "status": "active",
+  "rating": 5.0,
+  "reviews": [
+   {
+    "id": "rev-3-0",
+    "author": "Nusrat J.",
+    "rating": 5,
+    "comment": "Packaging was neat and the product is solid.",
+    "date": "2026-11-19"
+   },
+   {
+    "id": "rev-3-1",
+    "author": "Rafiq H.",
+    "rating": 5,
+    "comment": "Soft and well made.",
+    "date": "2026-11-13"
+   }
+  ],
+  "sold": 150,
+  "createdAt": "2026-11-03",
+  "seo": {
+   "title": "Performance Sport Socks | Nunest Bucket",
+   "description": "Cushioned heel and breathable mesh for long runs."
+  }
+ },
+ {
+  "id": "prod-004",
+  "slug": "merino-wool-blend-crew",
+  "name": "Merino Wool Blend Crew",
+  "categoryId": "cat-001",
+  "description": "Warm in winter, never itchy. A merino and cotton blend.",
+  "specifications": [
+   {
+    "label": "Material",
+    "value": "Premium blend"
+   },
+   {
+    "label": "Care",
+    "value": "Machine wash cold"
+   },
+   {
+    "label": "Origin",
+    "value": "Bangladesh"
+   }
+  ],
+  "price": 650,
+  "salePrice": 549,
+  "stock": 45,
+  "images": [
+   "art:sock:#7A5C3E:#EDE7DA",
+   "art:sock:#7A5C3E:#E6E1D6"
+  ],
+  "videos": [],
+  "variants": [
+   {
+    "name": "Size",
+    "options": [
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Colour",
+    "options": [
+     "Brown",
+     "Charcoal"
+    ]
+   }
+  ],
+  "isFeatured": true,
+  "isBestSeller": false,
+  "isNewArrival": false,
+  "isFreeDelivery": false,
+  "status": "active",
+  "rating": 4.5,
+  "reviews": [
+   {
+    "id": "rev-4-0",
+    "author": "Rafiq H.",
+    "rating": 5,
+    "comment": "Fits well and feels premium.",
+    "date": "2026-11-10"
+   },
+   {
+    "id": "rev-4-1",
+    "author": "Farhana K.",
+    "rating": 4,
+    "comment": "Soft and well made.",
+    "date": "2026-11-04"
+   }
+  ],
+  "sold": 95,
+  "createdAt": "2026-9-20",
+  "seo": {
+   "title": "Merino Wool Blend Crew | Nunest Bucket",
+   "description": "Warm in winter, never itchy. A merino and cotton blend."
+  }
+ },
+ {
+  "id": "prod-005",
+  "slug": "classic-striped-crew",
+  "name": "Classic Striped Crew",
+  "categoryId": "cat-001",
+  "description": "Understated stripes in a mid-calf crew.",
+  "specifications": [
+   {
+    "label": "Material",
+    "value": "Premium blend"
+   },
+   {
+    "label": "Care",
+    "value": "Machine wash cold"
+   },
+   {
+    "label": "Origin",
+    "value": "Bangladesh"
+   }
+  ],
+  "price": 380,
+  "stock": 70,
+  "images": [
+   "art:sock:#1F2A44:#E6E1D6",
+   "art:sock:#1F2A44:#F1ECE2"
+  ],
+  "videos": [],
+  "variants": [
+   {
+    "name": "Size",
+    "options": [
+     "Free Size"
+    ]
+   },
+   {
+    "name": "Colour",
+    "options": [
+     "Navy",
+     "Maroon"
+    ]
+   }
+  ],
+  "isFeatured": true,
+  "isBestSeller": false,
+  "isNewArrival": true,
+  "isFreeDelivery": true,
+  "status": "active",
+  "rating": 4.7,
+  "reviews": [
+   {
+    "id": "rev-5-0",
+    "author": "Imran S.",
+    "rating": 5,
+    "comment": "Fits well and feels premium.",
+    "date": "2026-11-04"
+   },
+   {
+    "id": "rev-5-1",
+    "author": "Imran S.",
+    "rating": 5,
+    "comment": "Packaging was neat and the product is solid.",
+    "date": "2026-11-07"
+   },
+   {
+    "id": "rev-5-2",
+    "author": "Tanvir A.",
+    "rating": 4,
+    "comment": "Soft and well made.",
+    "date": "2026-11-23"
+   }
+  ],
+  "sold": 120,
+  "createdAt": "2026-11-04",
+  "seo": {
+   "title": "Classic Striped Crew | Nunest Bucket",
+   "description": "Understated stripes in a mid-calf crew."
+  }
+ },
+ {
+  "id": "prod-006",
+  "slug": "gift-box-5-pair-socks-set",
+  "name": "Gift Box: 5 Pair Socks Set",
+  "categoryId": "cat-001",
+  "description": "Five pairs in a keepsake box. Ready to give.",
+  "specifications": [
+   {
+    "label": "Material",
+    "value": "Premium blend"
+   },
+   {
+    "label": "Care",
+    "value": "Machine wash cold"
+   },
+   {
+    "label": "Origin",
+    "value": "Bangladesh"
+   }
+  ],
+  "price": 1450,
+  "salePrice": 1190,
+  "stock": 30,
+  "images": [
+   "art:sock:#B99A72:#F1ECE2",
+   "art:sock:#B99A72:#E9E3D7"
+  ],
+  "videos": [],
+  "variants": [
+   {
+    "name": "Size",
+    "options": [
+     "Free Size"
+    ]
+   }
+  ],
+  "isFeatured": true,
+  "isBestSeller": true,
+  "isNewArrival": false,
+  "isFreeDelivery": false,
+  "status": "active",
+  "rating": 4.5,
+  "reviews": [
+   {
+    "id": "rev-6-0",
+    "author": "Imran S.",
+    "rating": 4,
+    "comment": "Exactly as shown. Happy with it.",
+    "date": "2026-11-22"
+   },
+   {
+    "id": "rev-6-1",
+    "author": "Imran S.",
+    "rating": 5,
+    "comment": "Delivery was quick. Would order again.",
+    "date": "2026-11-15"
+   }
+  ],
+  "sold": 210,
+  "createdAt": "2026-9-20",
+  "seo": {
+   "title": "Gift Box: 5 Pair Socks Set | Nunest Bucket",
+   "description": "Five pairs in a keepsake box. Ready to give."
+  }
+ },
+ {
+  "id": "prod-007",
+  "slug": "minimal-steel-watch",
+  "name": "Minimal Steel Watch",
+  "categoryId": "cat-002",
+  "description": "Brushed steel case, sapphire-look glass and a quiet dial.",
+  "specifications": [
+   {
+    "label": "Material",
+    "value": "Premium blend"
+   },
+   {
+    "label": "Care",
+    "value": "Machine wash cold"
+   },
+   {
+    "label": "Origin",
+    "value": "Bangladesh"
+   }
+  ],
+  "price": 2490,
+  "salePrice": 1990,
+  "stock": 25,
+  "images": [
+   "art:watch:#171717:#E9E3D7",
+   "art:watch:#171717:#EDE7DA"
+  ],
+  "videos": [],
+  "variants": [
+   {
+    "name": "Model",
+    "options": [
+     "38 mm",
+     "42 mm"
+    ]
+   },
+   {
+    "name": "Strap colour",
+    "options": [
+     "Black",
+     "Tan",
+     "Silver"
+    ]
+   }
+  ],
+  "isFeatured": true,
+  "isBestSeller": false,
+  "isNewArrival": true,
+  "isFreeDelivery": false,
+  "status": "active",
+  "rating": 5.0,
+  "reviews": [
+   {
+    "id": "rev-7-0",
+    "author": "Tanvir A.",
+    "rating": 5,
+    "comment": "Fits well and feels premium.",
+    "date": "2026-11-26"
+   },
+   {
+    "id": "rev-7-1",
+    "author": "Nusrat J.",
+    "rating": 5,
+    "comment": "Fits well and feels premium.",
+    "date": "2026-11-03"
+   },
+   {
+    "id": "rev-7-2",
+    "author": "Imran S.",
+    "rating": 5,
+    "comment": "Soft and well made.",
+    "date": "2026-11-16"
+   }
+  ],
+  "sold": 60,
+  "createdAt": "2026-11-12",
+  "seo": {
+   "title": "Minimal Steel Watch | Nunest Bucket",
+   "description": "Brushed steel case, sapphire-look glass and a quiet dial."
+  }
+ },
+ {
+  "id": "prod-008",
+  "slug": "classic-leather-strap-watch",
+  "name": "Classic Leather Strap Watch",
+  "categoryId": "cat-002",
+  "description": "A dress watch with a hand-stitched leather strap.",
+  "specifications": [
+   {
+    "label": "Material",
+    "value": "Premium blend"
+   },
+   {
+    "label": "Care",
+    "value": "Machine wash cold"
+   },
+   {
+    "label": "Origin",
+    "value": "Bangladesh"
+   }
+  ],
+  "price": 2990,
+  "stock": 18,
+  "images": [
+   "art:watch:#6B5436:#EDE7DA",
+   "art:watch:#6B5436:#E6E1D6"
+  ],
+  "videos": [],
+  "variants": [
+   {
+    "name": "Model",
+    "options": [
+     "40 mm"
+    ]
+   },
+   {
+    "name": "Strap colour",
+    "options": [
+     "Brown",
+     "Black"
+    ]
+   }
+  ],
+  "isFeatured": false,
+  "isBestSeller": true,
+  "isNewArrival": false,
+  "isFreeDelivery": false,
+  "status": "active",
+  "rating": 4.7,
+  "reviews": [
+   {
+    "id": "rev-8-0",
+    "author": "Tanvir A.",
+    "rating": 5,
+    "comment": "Great quality for the price.",
+    "date": "2026-11-04"
+   },
+   {
+    "id": "rev-8-1",
+    "author": "Imran S.",
+    "rating": 5,
+    "comment": "Fits well and feels premium.",
+    "date": "2026-11-25"
+   },
+   {
+    "id": "rev-8-2",
+    "author": "Tanvir A.",
+    "rating": 4,
+    "comment": "Exactly as shown. Happy with it.",
+    "date": "2026-11-14"
+   }
+  ],
+  "sold": 88,
+  "createdAt": "2026-9-03",
+  "seo": {
+   "title": "Classic Leather Strap Watch | Nunest Bucket",
+   "description": "A dress watch with a hand-stitched leather strap."
+  }
+ },
+ {
+  "id": "prod-009",
+  "slug": "canvas-low-top-sneakers",
+  "name": "Canvas Low-Top Sneakers",
+  "categoryId": "cat-003",
+  "description": "Soft canvas upper with a cushioned insole.",
+  "specifications": [
+   {
+    "label": "Material",
+    "value": "Premium blend"
+   },
+   {
+    "label": "Care",
+    "value": "Machine wash cold"
+   },
+   {
+    "label": "Origin",
+    "value": "Bangladesh"
+   }
+  ],
+  "price": 1890,
+  "salePrice": 1590,
+  "stock": 40,
+  "images": [
+   "art:shoe:#3B3A38:#E6E1D6",
+   "art:shoe:#3B3A38:#F1ECE2"
+  ],
+  "videos": [],
+  "variants": [
+   {
+    "name": "Size",
+    "options": [
+     "39",
+     "40",
+     "41",
+     "42",
+     "43",
+     "44"
+    ]
+   },
+   {
+    "name": "Colour",
+    "options": [
+     "White",
+     "Black"
+    ]
+   }
+  ],
+  "isFeatured": true,
+  "isBestSeller": true,
+  "isNewArrival": false,
+  "isFreeDelivery": false,
+  "status": "active",
+  "rating": 5.0,
+  "reviews": [
+   {
+    "id": "rev-9-0",
+    "author": "Mahin T.",
+    "rating": 5,
+    "comment": "Soft and well made.",
+    "date": "2026-11-26"
+   },
+   {
+    "id": "rev-9-1",
+    "author": "Mahin T.",
+    "rating": 5,
+    "comment": "Delivery was quick. Would order again.",
+    "date": "2026-11-23"
+   }
+  ],
+  "sold": 175,
+  "createdAt": "2026-9-13",
+  "seo": {
+   "title": "Canvas Low-Top Sneakers | Nunest Bucket",
+   "description": "Soft canvas upper with a cushioned insole."
+  }
+ },
+ {
+  "id": "prod-010",
+  "slug": "everyday-runner",
+  "name": "Everyday Runner",
+  "categoryId": "cat-003",
+  "description": "Lightweight runner built for city miles.",
+  "specifications": [
+   {
+    "label": "Material",
+    "value": "Premium blend"
+   },
+   {
+    "label": "Care",
+    "value": "Machine wash cold"
+   },
+   {
+    "label": "Origin",
+    "value": "Bangladesh"
+   }
+  ],
+  "price": 2390,
+  "stock": 35,
+  "images": [
+   "art:shoe:#2F5D50:#F1ECE2",
+   "art:shoe:#2F5D50:#E9E3D7"
+  ],
+  "videos": [],
+  "variants": [
+   {
+    "name": "Size",
+    "options": [
+     "39",
+     "40",
+     "41",
+     "42",
+     "43",
+     "44"
+    ]
+   },
+   {
+    "name": "Colour",
+    "options": [
+     "Green",
+     "Grey"
+    ]
+   }
+  ],
+  "isFeatured": false,
+  "isBestSeller": false,
+  "isNewArrival": true,
+  "isFreeDelivery": false,
+  "status": "active",
+  "rating": 4.7,
+  "reviews": [
+   {
+    "id": "rev-10-0",
+    "author": "Imran S.",
+    "rating": 5,
+    "comment": "Great quality for the price.",
+    "date": "2026-11-27"
+   },
+   {
+    "id": "rev-10-1",
+    "author": "Rafiq H.",
+    "rating": 5,
+    "comment": "Exactly as shown. Happy with it.",
+    "date": "2026-11-23"
+   },
+   {
+    "id": "rev-10-2",
+    "author": "Sadia R.",
+    "rating": 4,
+    "comment": "Great quality for the price.",
+    "date": "2026-11-24"
+   }
+  ],
+  "sold": 70,
+  "createdAt": "2026-11-24",
+  "seo": {
+   "title": "Everyday Runner | Nunest Bucket",
+   "description": "Lightweight runner built for city miles."
+  }
+ },
+ {
+  "id": "prod-011",
+  "slug": "leather-card-wallet",
+  "name": "Leather Card Wallet",
+  "categoryId": "cat-004",
+  "description": "Slim full-grain leather wallet with four card slots.",
+  "specifications": [
+   {
+    "label": "Material",
+    "value": "Premium blend"
+   },
+   {
+    "label": "Care",
+    "value": "Machine wash cold"
+   },
+   {
+    "label": "Origin",
+    "value": "Bangladesh"
+   }
+  ],
+  "price": 790,
+  "salePrice": 650,
+  "stock": 55,
+  "images": [
+   "art:wallet:#6B5436:#E9E3D7",
+   "art:wallet:#6B5436:#EDE7DA"
+  ],
+  "videos": [],
+  "variants": [
+   {
+    "name": "Colour",
+    "options": [
+     "Black",
+     "Brown"
+    ]
+   }
+  ],
+  "isFeatured": false,
+  "isBestSeller": true,
+  "isNewArrival": false,
+  "isFreeDelivery": false,
+  "status": "active",
+  "rating": 5.0,
+  "reviews": [
+   {
+    "id": "rev-11-0",
+    "author": "Sadia R.",
+    "rating": 5,
+    "comment": "Packaging was neat and the product is solid.",
+    "date": "2026-11-27"
+   },
+   {
+    "id": "rev-11-1",
+    "author": "Farhana K.",
+    "rating": 5,
+    "comment": "Packaging was neat and the product is solid.",
+    "date": "2026-11-13"
+   },
+   {
+    "id": "rev-11-2",
+    "author": "Sadia R.",
+    "rating": 5,
+    "comment": "Great quality for the price.",
+    "date": "2026-11-15"
+   }
+  ],
+  "sold": 130,
+  "createdAt": "2026-9-13",
+  "seo": {
+   "title": "Leather Card Wallet | Nunest Bucket",
+   "description": "Slim full-grain leather wallet with four card slots."
+  }
+ },
+ {
+  "id": "prod-012",
+  "slug": "gift-wrap-card-set",
+  "name": "Gift Wrap & Card Set",
+  "categoryId": "cat-005",
+  "description": "Recycled wrap, ribbon and a handwritten-style card.",
+  "specifications": [
+   {
+    "label": "Material",
+    "value": "Premium blend"
+   },
+   {
+    "label": "Care",
+    "value": "Machine wash cold"
+   },
+   {
+    "label": "Origin",
+    "value": "Bangladesh"
+   }
+  ],
+  "price": 250,
+  "stock": 90,
+  "images": [
+   "art:gift:#171717:#EDE7DA",
+   "art:gift:#171717:#E6E1D6"
+  ],
+  "videos": [],
+  "variants": [],
+  "isFeatured": false,
+  "isBestSeller": false,
+  "isNewArrival": false,
+  "isFreeDelivery": false,
+  "status": "active",
+  "rating": 4.5,
+  "reviews": [
+   {
+    "id": "rev-12-0",
+    "author": "Imran S.",
+    "rating": 4,
+    "comment": "Exactly as shown. Happy with it.",
+    "date": "2026-11-02"
+   },
+   {
+    "id": "rev-12-1",
+    "author": "Nusrat J.",
+    "rating": 5,
+    "comment": "Fits well and feels premium.",
+    "date": "2026-11-24"
+   }
+  ],
+  "sold": 40,
+  "createdAt": "2026-9-09",
+  "seo": {
+   "title": "Gift Wrap & Card Set | Nunest Bucket",
+   "description": "Recycled wrap, ribbon and a handwritten-style card."
+  }
+ }
+]

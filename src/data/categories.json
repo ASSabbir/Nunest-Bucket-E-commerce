@@ -1,0 +1,67 @@
+[
+ {
+  "id": "cat-001",
+  "name": "Socks",
+  "slug": "socks",
+  "description": "Everyday socks cut for comfort, fit and staying power.",
+  "image": "art:sock:#171717:#E9E3D7",
+  "sortOrder": 1,
+  "active": true,
+  "seo": {
+   "title": "Socks | Nunest Bucket",
+   "description": "Everyday socks cut for comfort, fit and staying power."
+  }
+ },
+ {
+  "id": "cat-002",
+  "name": "Watches",
+  "slug": "watches",
+  "description": "Clean dials and quiet straps for daily wear.",
+  "image": "art:watch:#171717:#EFEAE0",
+  "sortOrder": 2,
+  "active": true,
+  "seo": {
+   "title": "Watches | Nunest Bucket",
+   "description": "Clean dials and quiet straps for daily wear."
+  }
+ },
+ {
+  "id": "cat-003",
+  "name": "Shoes",
+  "slug": "shoes",
+  "description": "Sneakers and runners that work with everything.",
+  "image": "art:shoe:#3B3A38:#E7E2D8",
+  "sortOrder": 3,
+  "active": true,
+  "seo": {
+   "title": "Shoes | Nunest Bucket",
+   "description": "Sneakers and runners that work with everything."
+  }
+ },
+ {
+  "id": "cat-004",
+  "name": "Accessories",
+  "slug": "accessories",
+  "description": "Small leather goods and finishing touches.",
+  "image": "art:wallet:#6B5436:#EDE7DB",
+  "sortOrder": 4,
+  "active": true,
+  "seo": {
+   "title": "Accessories | Nunest Bucket",
+   "description": "Small leather goods and finishing touches."
+  }
+ },
+ {
+  "id": "cat-005",
+  "name": "Other Products",
+  "slug": "other-products",
+  "description": "Gift wrap and extras to round off an order.",
+  "image": "art:gift:#171717:#E8E5E0",
+  "sortOrder": 5,
+  "active": true,
+  "seo": {
+   "title": "Other Products | Nunest Bucket",
+   "description": "Gift wrap and extras to round off an order."
+  }
+ }
+]

@@ -1,0 +1,1202 @@
+{
+ "divisions": [
+  {
+   "id": "dhaka",
+   "name": "Dhaka",
+   "districts": [
+    {
+     "id": "dhaka",
+     "name": "Dhaka"
+    },
+    {
+     "id": "faridpur",
+     "name": "Faridpur"
+    },
+    {
+     "id": "gazipur",
+     "name": "Gazipur"
+    },
+    {
+     "id": "gopalganj",
+     "name": "Gopalganj"
+    },
+    {
+     "id": "kishoreganj",
+     "name": "Kishoreganj"
+    },
+    {
+     "id": "madaripur",
+     "name": "Madaripur"
+    },
+    {
+     "id": "manikganj",
+     "name": "Manikganj"
+    },
+    {
+     "id": "munshiganj",
+     "name": "Munshiganj"
+    },
+    {
+     "id": "narayanganj",
+     "name": "Narayanganj"
+    },
+    {
+     "id": "narsingdi",
+     "name": "Narsingdi"
+    },
+    {
+     "id": "rajbari",
+     "name": "Rajbari"
+    },
+    {
+     "id": "shariatpur",
+     "name": "Shariatpur"
+    },
+    {
+     "id": "tangail",
+     "name": "Tangail"
+    }
+   ]
+  },
+  {
+   "id": "chattogram",
+   "name": "Chattogram",
+   "districts": [
+    {
+     "id": "bandarban",
+     "name": "Bandarban"
+    },
+    {
+     "id": "brahmanbaria",
+     "name": "Brahmanbaria"
+    },
+    {
+     "id": "chandpur",
+     "name": "Chandpur"
+    },
+    {
+     "id": "chattogram",
+     "name": "Chattogram"
+    },
+    {
+     "id": "coxs-bazar",
+     "name": "Cox's Bazar"
+    },
+    {
+     "id": "cumilla",
+     "name": "Cumilla"
+    },
+    {
+     "id": "feni",
+     "name": "Feni"
+    },
+    {
+     "id": "khagrachhari",
+     "name": "Khagrachhari"
+    },
+    {
+     "id": "lakshmipur",
+     "name": "Lakshmipur"
+    },
+    {
+     "id": "noakhali",
+     "name": "Noakhali"
+    },
+    {
+     "id": "rangamati",
+     "name": "Rangamati"
+    }
+   ]
+  },
+  {
+   "id": "rajshahi",
+   "name": "Rajshahi",
+   "districts": [
+    {
+     "id": "bogura",
+     "name": "Bogura"
+    },
+    {
+     "id": "joypurhat",
+     "name": "Joypurhat"
+    },
+    {
+     "id": "naogaon",
+     "name": "Naogaon"
+    },
+    {
+     "id": "natore",
+     "name": "Natore"
+    },
+    {
+     "id": "chapainawabganj",
+     "name": "Chapainawabganj"
+    },
+    {
+     "id": "pabna",
+     "name": "Pabna"
+    },
+    {
+     "id": "rajshahi",
+     "name": "Rajshahi"
+    },
+    {
+     "id": "sirajganj",
+     "name": "Sirajganj"
+    }
+   ]
+  },
+  {
+   "id": "khulna",
+   "name": "Khulna",
+   "districts": [
+    {
+     "id": "bagerhat",
+     "name": "Bagerhat"
+    },
+    {
+     "id": "chuadanga",
+     "name": "Chuadanga"
+    },
+    {
+     "id": "jashore",
+     "name": "Jashore"
+    },
+    {
+     "id": "jhenaidah",
+     "name": "Jhenaidah"
+    },
+    {
+     "id": "khulna",
+     "name": "Khulna"
+    },
+    {
+     "id": "kushtia",
+     "name": "Kushtia"
+    },
+    {
+     "id": "magura",
+     "name": "Magura"
+    },
+    {
+     "id": "meherpur",
+     "name": "Meherpur"
+    },
+    {
+     "id": "narail",
+     "name": "Narail"
+    },
+    {
+     "id": "satkhira",
+     "name": "Satkhira"
+    }
+   ]
+  },
+  {
+   "id": "barishal",
+   "name": "Barishal",
+   "districts": [
+    {
+     "id": "barguna",
+     "name": "Barguna"
+    },
+    {
+     "id": "barishal",
+     "name": "Barishal"
+    },
+    {
+     "id": "bhola",
+     "name": "Bhola"
+    },
+    {
+     "id": "jhalokathi",
+     "name": "Jhalokathi"
+    },
+    {
+     "id": "patuakhali",
+     "name": "Patuakhali"
+    },
+    {
+     "id": "pirojpur",
+     "name": "Pirojpur"
+    }
+   ]
+  },
+  {
+   "id": "sylhet",
+   "name": "Sylhet",
+   "districts": [
+    {
+     "id": "habiganj",
+     "name": "Habiganj"
+    },
+    {
+     "id": "moulvibazar",
+     "name": "Moulvibazar"
+    },
+    {
+     "id": "sunamganj",
+     "name": "Sunamganj"
+    },
+    {
+     "id": "sylhet",
+     "name": "Sylhet"
+    }
+   ]
+  },
+  {
+   "id": "rangpur",
+   "name": "Rangpur",
+   "districts": [
+    {
+     "id": "dinajpur",
+     "name": "Dinajpur"
+    },
+    {
+     "id": "gaibandha",
+     "name": "Gaibandha"
+    },
+    {
+     "id": "kurigram",
+     "name": "Kurigram"
+    },
+    {
+     "id": "lalmonirhat",
+     "name": "Lalmonirhat"
+    },
+    {
+     "id": "nilphamari",
+     "name": "Nilphamari"
+    },
+    {
+     "id": "panchagarh",
+     "name": "Panchagarh"
+    },
+    {
+     "id": "rangpur",
+     "name": "Rangpur"
+    },
+    {
+     "id": "thakurgaon",
+     "name": "Thakurgaon"
+    }
+   ]
+  },
+  {
+   "id": "mymensingh",
+   "name": "Mymensingh",
+   "districts": [
+    {
+     "id": "jamalpur",
+     "name": "Jamalpur"
+    },
+    {
+     "id": "mymensingh",
+     "name": "Mymensingh"
+    },
+    {
+     "id": "netrokona",
+     "name": "Netrokona"
+    },
+    {
+     "id": "sherpur",
+     "name": "Sherpur"
+    }
+   ]
+  }
+ ],
+ "upazilas": {
+  "dhaka": [
+   {
+    "id": "dhanmondi",
+    "name": "Dhanmondi"
+   },
+   {
+    "id": "mohammadpur",
+    "name": "Mohammadpur"
+   },
+   {
+    "id": "mirpur",
+    "name": "Mirpur"
+   },
+   {
+    "id": "uttara",
+    "name": "Uttara"
+   },
+   {
+    "id": "gulshan",
+    "name": "Gulshan"
+   },
+   {
+    "id": "banani",
+    "name": "Banani"
+   },
+   {
+    "id": "motijheel",
+    "name": "Motijheel"
+   },
+   {
+    "id": "tejgaon",
+    "name": "Tejgaon"
+   },
+   {
+    "id": "pallabi",
+    "name": "Pallabi"
+   },
+   {
+    "id": "khilgaon",
+    "name": "Khilgaon"
+   },
+   {
+    "id": "badda",
+    "name": "Badda"
+   },
+   {
+    "id": "rampura",
+    "name": "Rampura"
+   },
+   {
+    "id": "kafrul",
+    "name": "Kafrul"
+   },
+   {
+    "id": "demra",
+    "name": "Demra"
+   },
+   {
+    "id": "jatrabari",
+    "name": "Jatrabari"
+   },
+   {
+    "id": "lalbagh",
+    "name": "Lalbagh"
+   },
+   {
+    "id": "sutrapur",
+    "name": "Sutrapur"
+   },
+   {
+    "id": "hazaribagh",
+    "name": "Hazaribagh"
+   },
+   {
+    "id": "kotwali",
+    "name": "Kotwali"
+   },
+   {
+    "id": "shahbagh",
+    "name": "Shahbagh"
+   },
+   {
+    "id": "ramna",
+    "name": "Ramna"
+   },
+   {
+    "id": "cantonment",
+    "name": "Cantonment"
+   },
+   {
+    "id": "bangshal",
+    "name": "Bangshal"
+   },
+   {
+    "id": "adabor",
+    "name": "Adabor"
+   },
+   {
+    "id": "sabujbagh",
+    "name": "Sabujbagh"
+   },
+   {
+    "id": "savar",
+    "name": "Savar"
+   },
+   {
+    "id": "keraniganj",
+    "name": "Keraniganj"
+   },
+   {
+    "id": "dhamrai",
+    "name": "Dhamrai"
+   },
+   {
+    "id": "dohar",
+    "name": "Dohar"
+   },
+   {
+    "id": "nawabganj",
+    "name": "Nawabganj"
+   }
+  ],
+  "faridpur": [
+   {
+    "id": "faridpur-sadar",
+    "name": "Faridpur Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "gazipur": [
+   {
+    "id": "gazipur-sadar",
+    "name": "Gazipur Sadar"
+   },
+   {
+    "id": "tongi",
+    "name": "Tongi"
+   },
+   {
+    "id": "kaliakair",
+    "name": "Kaliakair"
+   },
+   {
+    "id": "kaliganj",
+    "name": "Kaliganj"
+   },
+   {
+    "id": "kapasia",
+    "name": "Kapasia"
+   },
+   {
+    "id": "sreepur",
+    "name": "Sreepur"
+   }
+  ],
+  "gopalganj": [
+   {
+    "id": "gopalganj-sadar",
+    "name": "Gopalganj Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "kishoreganj": [
+   {
+    "id": "kishoreganj-sadar",
+    "name": "Kishoreganj Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "madaripur": [
+   {
+    "id": "madaripur-sadar",
+    "name": "Madaripur Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "manikganj": [
+   {
+    "id": "manikganj-sadar",
+    "name": "Manikganj Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "munshiganj": [
+   {
+    "id": "munshiganj-sadar",
+    "name": "Munshiganj Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "narayanganj": [
+   {
+    "id": "narayanganj-sadar",
+    "name": "Narayanganj Sadar"
+   },
+   {
+    "id": "rupganj",
+    "name": "Rupganj"
+   },
+   {
+    "id": "sonargaon",
+    "name": "Sonargaon"
+   },
+   {
+    "id": "araihazar",
+    "name": "Araihazar"
+   },
+   {
+    "id": "bandar",
+    "name": "Bandar"
+   }
+  ],
+  "narsingdi": [
+   {
+    "id": "narsingdi-sadar",
+    "name": "Narsingdi Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "rajbari": [
+   {
+    "id": "rajbari-sadar",
+    "name": "Rajbari Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "shariatpur": [
+   {
+    "id": "shariatpur-sadar",
+    "name": "Shariatpur Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "tangail": [
+   {
+    "id": "tangail-sadar",
+    "name": "Tangail Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "bandarban": [
+   {
+    "id": "bandarban-sadar",
+    "name": "Bandarban Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "brahmanbaria": [
+   {
+    "id": "brahmanbaria-sadar",
+    "name": "Brahmanbaria Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "chandpur": [
+   {
+    "id": "chandpur-sadar",
+    "name": "Chandpur Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "chattogram": [
+   {
+    "id": "kotwali",
+    "name": "Kotwali"
+   },
+   {
+    "id": "panchlaish",
+    "name": "Panchlaish"
+   },
+   {
+    "id": "pahartali",
+    "name": "Pahartali"
+   },
+   {
+    "id": "double-mooring",
+    "name": "Double Mooring"
+   },
+   {
+    "id": "halishahar",
+    "name": "Halishahar"
+   },
+   {
+    "id": "patenga",
+    "name": "Patenga"
+   },
+   {
+    "id": "sitakunda",
+    "name": "Sitakunda"
+   },
+   {
+    "id": "hathazari",
+    "name": "Hathazari"
+   },
+   {
+    "id": "raozan",
+    "name": "Raozan"
+   }
+  ],
+  "coxs-bazar": [
+   {
+    "id": "coxs-bazar-sadar",
+    "name": "Cox's Bazar Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "cumilla": [
+   {
+    "id": "cumilla-sadar",
+    "name": "Cumilla Sadar"
+   },
+   {
+    "id": "daudkandi",
+    "name": "Daudkandi"
+   },
+   {
+    "id": "laksam",
+    "name": "Laksam"
+   },
+   {
+    "id": "chandina",
+    "name": "Chandina"
+   },
+   {
+    "id": "debidwar",
+    "name": "Debidwar"
+   }
+  ],
+  "feni": [
+   {
+    "id": "feni-sadar",
+    "name": "Feni Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "khagrachhari": [
+   {
+    "id": "khagrachhari-sadar",
+    "name": "Khagrachhari Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "lakshmipur": [
+   {
+    "id": "lakshmipur-sadar",
+    "name": "Lakshmipur Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "noakhali": [
+   {
+    "id": "noakhali-sadar",
+    "name": "Noakhali Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "rangamati": [
+   {
+    "id": "rangamati-sadar",
+    "name": "Rangamati Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "bogura": [
+   {
+    "id": "bogura-sadar",
+    "name": "Bogura Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "joypurhat": [
+   {
+    "id": "joypurhat-sadar",
+    "name": "Joypurhat Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "naogaon": [
+   {
+    "id": "naogaon-sadar",
+    "name": "Naogaon Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "natore": [
+   {
+    "id": "natore-sadar",
+    "name": "Natore Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "chapainawabganj": [
+   {
+    "id": "chapainawabganj-sadar",
+    "name": "Chapainawabganj Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "pabna": [
+   {
+    "id": "pabna-sadar",
+    "name": "Pabna Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "rajshahi": [
+   {
+    "id": "boalia",
+    "name": "Boalia"
+   },
+   {
+    "id": "motihar",
+    "name": "Motihar"
+   },
+   {
+    "id": "paba",
+    "name": "Paba"
+   },
+   {
+    "id": "godagari",
+    "name": "Godagari"
+   },
+   {
+    "id": "bagmara",
+    "name": "Bagmara"
+   }
+  ],
+  "sirajganj": [
+   {
+    "id": "sirajganj-sadar",
+    "name": "Sirajganj Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "bagerhat": [
+   {
+    "id": "bagerhat-sadar",
+    "name": "Bagerhat Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "chuadanga": [
+   {
+    "id": "chuadanga-sadar",
+    "name": "Chuadanga Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "jashore": [
+   {
+    "id": "jashore-sadar",
+    "name": "Jashore Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "jhenaidah": [
+   {
+    "id": "jhenaidah-sadar",
+    "name": "Jhenaidah Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "khulna": [
+   {
+    "id": "khulna-sadar",
+    "name": "Khulna Sadar"
+   },
+   {
+    "id": "sonadanga",
+    "name": "Sonadanga"
+   },
+   {
+    "id": "daulatpur",
+    "name": "Daulatpur"
+   },
+   {
+    "id": "khalishpur",
+    "name": "Khalishpur"
+   },
+   {
+    "id": "batiaghata",
+    "name": "Batiaghata"
+   }
+  ],
+  "kushtia": [
+   {
+    "id": "kushtia-sadar",
+    "name": "Kushtia Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "magura": [
+   {
+    "id": "magura-sadar",
+    "name": "Magura Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "meherpur": [
+   {
+    "id": "meherpur-sadar",
+    "name": "Meherpur Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "narail": [
+   {
+    "id": "narail-sadar",
+    "name": "Narail Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "satkhira": [
+   {
+    "id": "satkhira-sadar",
+    "name": "Satkhira Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "barguna": [
+   {
+    "id": "barguna-sadar",
+    "name": "Barguna Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "barishal": [
+   {
+    "id": "barishal-sadar",
+    "name": "Barishal Sadar"
+   },
+   {
+    "id": "bakerganj",
+    "name": "Bakerganj"
+   },
+   {
+    "id": "babuganj",
+    "name": "Babuganj"
+   },
+   {
+    "id": "gournadi",
+    "name": "Gournadi"
+   },
+   {
+    "id": "wazirpur",
+    "name": "Wazirpur"
+   }
+  ],
+  "bhola": [
+   {
+    "id": "bhola-sadar",
+    "name": "Bhola Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "jhalokathi": [
+   {
+    "id": "jhalokathi-sadar",
+    "name": "Jhalokathi Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "patuakhali": [
+   {
+    "id": "patuakhali-sadar",
+    "name": "Patuakhali Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "pirojpur": [
+   {
+    "id": "pirojpur-sadar",
+    "name": "Pirojpur Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "habiganj": [
+   {
+    "id": "habiganj-sadar",
+    "name": "Habiganj Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "moulvibazar": [
+   {
+    "id": "moulvibazar-sadar",
+    "name": "Moulvibazar Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "sunamganj": [
+   {
+    "id": "sunamganj-sadar",
+    "name": "Sunamganj Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "sylhet": [
+   {
+    "id": "sylhet-sadar",
+    "name": "Sylhet Sadar"
+   },
+   {
+    "id": "beanibazar",
+    "name": "Beanibazar"
+   },
+   {
+    "id": "companiganj",
+    "name": "Companiganj"
+   },
+   {
+    "id": "jaintiapur",
+    "name": "Jaintiapur"
+   },
+   {
+    "id": "golapganj",
+    "name": "Golapganj"
+   }
+  ],
+  "dinajpur": [
+   {
+    "id": "dinajpur-sadar",
+    "name": "Dinajpur Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "gaibandha": [
+   {
+    "id": "gaibandha-sadar",
+    "name": "Gaibandha Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "kurigram": [
+   {
+    "id": "kurigram-sadar",
+    "name": "Kurigram Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "lalmonirhat": [
+   {
+    "id": "lalmonirhat-sadar",
+    "name": "Lalmonirhat Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "nilphamari": [
+   {
+    "id": "nilphamari-sadar",
+    "name": "Nilphamari Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "panchagarh": [
+   {
+    "id": "panchagarh-sadar",
+    "name": "Panchagarh Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "rangpur": [
+   {
+    "id": "rangpur-sadar",
+    "name": "Rangpur Sadar"
+   },
+   {
+    "id": "mithapukur",
+    "name": "Mithapukur"
+   },
+   {
+    "id": "pirganj",
+    "name": "Pirganj"
+   },
+   {
+    "id": "badarganj",
+    "name": "Badarganj"
+   },
+   {
+    "id": "gangachara",
+    "name": "Gangachara"
+   }
+  ],
+  "thakurgaon": [
+   {
+    "id": "thakurgaon-sadar",
+    "name": "Thakurgaon Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "jamalpur": [
+   {
+    "id": "jamalpur-sadar",
+    "name": "Jamalpur Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "mymensingh": [
+   {
+    "id": "mymensingh-sadar",
+    "name": "Mymensingh Sadar"
+   },
+   {
+    "id": "muktagachha",
+    "name": "Muktagachha"
+   },
+   {
+    "id": "trishal",
+    "name": "Trishal"
+   },
+   {
+    "id": "bhaluka",
+    "name": "Bhaluka"
+   },
+   {
+    "id": "phulpur",
+    "name": "Phulpur"
+   }
+  ],
+  "netrokona": [
+   {
+    "id": "netrokona-sadar",
+    "name": "Netrokona Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ],
+  "sherpur": [
+   {
+    "id": "sherpur-sadar",
+    "name": "Sherpur Sadar"
+   },
+   {
+    "id": "other-upazila",
+    "name": "Other upazila"
+   }
+  ]
+ }
+}
