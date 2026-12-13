@@ -1,12 +1,13 @@
-import { eq } from "drizzle-orm";
-import { audit } from "@/lib/audit";
+import { eq, sql } from "drizzle-orm";
+import { audit, isUniqueViolation } from "@/lib/audit";
 import { getDb, schema } from "@/lib/db";
 import { cleanText } from "@/lib/domain/sanitize";
-import { badRequest, HttpError, tooMany, unauthorized } from "@/lib/errors";
+import { badRequest, conflict, HttpError, tooMany, unauthorized } from "@/lib/errors";
 import { sendSms } from "@/lib/integrations/sms";
 import { kv } from "@/lib/kv";
 import { log, maskPhone } from "@/lib/log";
-import { hmac, newId, randomDigits, safeEqual } from "@/lib/security/crypto";
+import { hmac, newId, randomDigits, safeEqual, sha256 } from "@/lib/security/crypto";
+import { fakeVerify, hashPassword, verifyPassword } from "@/lib/security/password";
 import { rateLimit } from "@/lib/security/ratelimit";
 import { createSession, type Meta } from "@/lib/security/session";
 import { toCustomer } from "@/lib/serialize";
@@ -65,8 +66,16 @@ export async function getMe(id: string) {
 
 export async function updateMe(id: string, patch: { name?: string; email?: string | null }) {
   const db = await getDb();
-  const [c] = await db.update(schema.customers).set({ ...(patch.name ? { name: cleanText(patch.name, 100) } : {}), ...(patch.email !== undefined ? { email: patch.email } : {}) }).where(eq(schema.customers.id, id)).returning();
-  return toCustomer(c);
+  try {
+    const [c] = await db.update(schema.customers).set({
+      ...(patch.name ? { name: cleanText(patch.name, 100) } : {}),
+      ...(patch.email !== undefined ? { email: patch.email ? patch.email.trim().toLowerCase() : null } : {}),
+    }).where(eq(schema.customers.id, id)).returning();
+    return toCustomer(c);
+  } catch (e) {
+    if (isUniqueViolation(e)) throw conflict("That email is already used by another account.");
+    throw e;
+  }
 }
 
 export async function addAddress(id: string, address: typeof schema.customers.$inferSelect["addresses"][number]) {
@@ -83,4 +92,53 @@ export async function removeAddress(id: string, index: number) {
   const db = await getDb();
   const [row] = await db.update(schema.customers).set({ addresses: c.addresses.filter((_, i) => i !== index) }).where(eq(schema.customers.id, id)).returning();
   return toCustomer(row);
+}
+
+// ───────────────── Email + password accounts (no SMS code needed) ─────────────────
+const GENERIC_LOGIN = "Incorrect email or password.";
+const WEAK = new Set(["12345678", "123456789", "1234567890", "11111111", "00000000", "password", "password1", "password123", "qwertyuiop", "iloveyou", "abcd1234", "12341234"]);
+
+function assertCustomerPassword(pw: string, email: string, phone: string) {
+  if (pw.length < 8) throw badRequest("Use at least 8 characters for your password.");
+  if (pw.length > 128) throw badRequest("Password is too long (max 128).");
+  const low = pw.toLowerCase();
+  if (WEAK.has(low) || low === email.toLowerCase() || low === phone || new Set(pw).size < 4) throw badRequest("That password is too easy to guess. Choose another.");
+}
+
+export async function registerCustomer(input: { name: string; email: string; phone: string; password: string }, meta: Meta) {
+  const email = input.email.trim().toLowerCase();
+  assertCustomerPassword(input.password, email, input.phone);
+  const db = await getDb();
+  const [byEmail] = await db.select({ id: schema.customers.id }).from(schema.customers).where(sql`lower(${schema.customers.email}) = ${email}`).limit(1);
+  if (byEmail) throw conflict("An account with this email already exists. Try signing in.");
+  const [byPhone] = await db.select({ id: schema.customers.id }).from(schema.customers).where(eq(schema.customers.phone, input.phone)).limit(1);
+  if (byPhone) throw conflict("This phone number is already used by another account.");
+  let c;
+  try {
+    [c] = await db.insert(schema.customers).values({
+      id: newId("cus"), name: cleanText(input.name, 100), email, phone: input.phone,
+      passwordHash: await hashPassword(input.password), lastLoginAt: new Date(),
+    }).returning();
+  } catch (e) {
+    if (isUniqueViolation(e)) throw conflict("An account with this email or phone number already exists.");
+    throw e;
+  }
+  await audit({ actorType: "customer", actorId: c.id, action: "customer.register", ip: meta.ip });
+  return { tokens: await createSession("customer", c.id, meta), customer: toCustomer(c) };
+}
+
+export async function loginCustomer(emailRaw: string, password: string, meta: Meta) {
+  const email = emailRaw.trim().toLowerCase();
+  await rateLimit("cust-login-pair", `${sha256(email)}:${meta.ip}`, 8, 900, true);
+  await rateLimit("cust-login-email", sha256(email), 40, 3600, true);
+  const db = await getDb();
+  const [c] = await db.select().from(schema.customers).where(sql`lower(${schema.customers.email}) = ${email}`).limit(1);
+  // Same message and similar timing whether or not the email exists.
+  if (!c || !c.passwordHash || c.disabled) { await fakeVerify(password); throw unauthorized(GENERIC_LOGIN); }
+  if (!(await verifyPassword(c.passwordHash, password))) {
+    await audit({ actorType: "customer", actorId: c.id, action: "customer.login_failed", ip: meta.ip });
+    throw unauthorized(GENERIC_LOGIN);
+  }
+  await db.update(schema.customers).set({ lastLoginAt: new Date() }).where(eq(schema.customers.id, c.id));
+  return { tokens: await createSession("customer", c.id, meta), customer: toCustomer(c) };
 }

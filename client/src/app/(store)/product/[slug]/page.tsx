@@ -9,7 +9,8 @@ import { stripHtml } from "@/lib/sanitize";
 import { unitPrice } from "@/lib/pricing";
 import { categoriesService } from "@/services/modules/categories.service";
 import { productsService } from "@/services/modules/products.service";
-
+// Refresh this page from the backend at most once a minute (and never freeze an empty page at build time).
+export const revalidate = 60;
 type Props = { params: Promise<{ slug: string }> };
 
 // Pre-build a static page for every product we know about at build time.

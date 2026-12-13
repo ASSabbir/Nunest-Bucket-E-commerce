@@ -10,7 +10,8 @@ import { safe } from "@/lib/safe";
 import { campaignsService } from "@/services/modules/campaigns.service";
 import { categoriesService } from "@/services/modules/categories.service";
 import { productsService } from "@/services/modules/products.service";
-
+// Refresh this page from the backend at most once a minute (and never freeze an empty page at build time).
+export const revalidate = 60;
 export const metadata: Metadata = {
   title: "Shop all products",
   description: "Browse premium socks, watches, shoes and accessories. Filter by price, category and availability.",

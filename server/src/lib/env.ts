@@ -18,7 +18,7 @@ const schema = z.object({
   REQUIRE_CUSTOMER_LOGIN_FOR_ORDERS: z.preprocess(blank, flag(false)),
   ORDERS_PER_IP_PER_HOUR: z.preprocess(blank, z.coerce.number().int().min(1).max(1000).default(10)),
   MAX_OPEN_ORDERS_PER_PHONE: z.preprocess(blank, z.coerce.number().int().min(1).max(50).default(3)),
-  SMS_PROVIDER: z.enum(["console", "bulksmsbd"]).default("console"),
+  SMS_PROVIDER: z.enum(["console", "bulksmsbd", "none"]).default("console"),
   BULKSMSBD_API_KEY: opt,
   BULKSMSBD_SENDER_ID: opt,
   STORAGE_DRIVER: z.enum(["local", "s3"]).default("local"),

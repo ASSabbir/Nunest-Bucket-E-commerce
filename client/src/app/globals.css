@@ -115,10 +115,10 @@
 /* Swiper: match the store's look (charcoal arrows in white circles). */
 :root { --swiper-theme-color: var(--foreground); --swiper-navigation-size: 15px; }
 .product-slider .swiper-button-prev, .product-slider .swiper-button-next {
-  width: 44px; height: 44px; border-radius: 9999px; background: var(--background); box-shadow: 0 6px 18px -6px rgb(0 0 0 / 0.35); font-weight: 700;
+  width: 44px; height: 44px; border-radius: 9999px;   font-weight: 700;
   transition: transform 0.3s var(--ease-out), background-color 0.3s, color 0.3s;
 }
-.product-slider .swiper-button-prev:hover, .product-slider .swiper-button-next:hover { background: var(--foreground); color: #fff; transform: scale(1.08); }
+.product-slider .swiper-button-prev:hover, .product-slider .swiper-button-next:hover {  transform: scale(1.08); }
 @media (max-width: 639px) { .product-slider .swiper-button-prev, .product-slider .swiper-button-next { display: none; } }
 
 /* Dialogs ease in. */

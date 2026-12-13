@@ -1,5 +1,6 @@
 "use client";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { Eye, EyeOff } from "lucide-react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
@@ -16,7 +17,7 @@ import { useAuth } from "@/store/auth";
 import { useWishlist } from "@/store/wishlist";
 import { ProductGrid } from "./ProductGrid";
 
-/** Customer account. Sign-in is a one-time code sent by SMS. The login itself is a secure cookie set by the server. */
+/** Customer account. Sign in with email + password. The login itself is a secure cookie set by the server. */
 export function AccountClient() {
   const hydrated = useHydrated();
   const qc = useQueryClient();
@@ -27,57 +28,69 @@ export function AccountClient() {
 }
 
 function SignIn({ onSignedIn }: { onSignedIn: (id: string) => void }) {
-  const [step, setStep] = useState<"phone" | "code">("phone");
-  const [form, setForm] = useState({ name: "", phone: "", code: "" });
+  const [mode, setMode] = useState<"signin" | "register">("signin");
+  const [form, setForm] = useState({ name: "", email: "", phone: "", password: "" });
+  const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
   const set = (k: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement>) => setForm((f) => ({ ...f, [k]: e.target.value }));
 
-  const sendCode = async (e?: React.FormEvent) => {
-    e?.preventDefault();
-    const phone = phoneSchema.safeParse(form.phone);
-    if (!phone.success) return setError(phone.error.issues[0].message);
-    setBusy(true); setError("");
-    try { await customersService.requestOtp(form.phone.trim()); setStep("code"); toast.success("Code sent by SMS"); }
-    catch (err) { setError((err as Error).message); }
-    setBusy(false);
-  };
-
-  const verify = async (e: React.FormEvent) => {
+  const submit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!/^\d{6}$/.test(form.code.trim())) return setError("Enter the 6-digit code from the SMS.");
+    const email = form.email.trim();
+    if (!/^\S+@\S+\.\S+$/.test(email)) return setError("Enter a valid email address.");
+    if (mode === "register") {
+      if (form.name.trim().length < 2) return setError("Enter your full name.");
+      const phone = phoneSchema.safeParse(form.phone);
+      if (!phone.success) return setError(phone.error.issues[0].message);
+      if (form.password.length < 8) return setError("Use at least 8 characters for your password.");
+    } else if (!form.password) return setError("Enter your password.");
     setBusy(true); setError("");
     try {
-      const customer = await customersService.verifyOtp(form.phone.trim(), form.code.trim(), form.name.trim() || undefined);
+      const customer = mode === "register"
+        ? await customersService.register({ name: form.name.trim(), email, phone: form.phone.trim(), password: form.password })
+        : await customersService.login(email, form.password);
       onSignedIn(customer.id);
       toast.success(`Welcome, ${customer.name.split(" ")[0]}`);
     } catch (err) { setError((err as Error).message); }
     setBusy(false);
   };
 
+  const switchMode = (m: "signin" | "register") => { setMode(m); setError(""); };
+
   return (
     <div className="container-page py-12 pb-24">
       <div className="mx-auto max-w-md">
-        <h1 className="display text-[clamp(2.5rem,6vw,4.75rem)]">Sign in</h1>
-        <p className="mt-2 text-sm text-muted">{step === "phone" ? "We will text you a 6-digit code. New here? Your account is created automatically." : `Enter the code we sent to ${form.phone}.`}</p>
-        {step === "phone" ? (
-          <form onSubmit={sendCode} className="mt-8 space-y-4" noValidate>
+        <h1 className="display text-[clamp(2.5rem,6vw,4.75rem)]">{mode === "signin" ? "Sign in" : "Create account"}</h1>
+        <p className="mt-2 text-sm text-muted">{mode === "signin" ? "Welcome back. Sign in to see your orders and saved addresses." : "Save your details for faster checkout and track every order."}</p>
+        <form onSubmit={submit} className="mt-8 space-y-4" noValidate>
+          {mode === "register" && (
+            <div><label className="label" htmlFor="name">Full name</label><input id="name" autoComplete="name" className="input" value={form.name} onChange={set("name")} /></div>
+          )}
+          <div><label className="label" htmlFor="email">Email</label><input id="email" type="email" autoComplete="username" className="input" value={form.email} onChange={set("email")} /></div>
+          {mode === "register" && (
             <div><label className="label" htmlFor="phone">Phone number</label><input id="phone" type="tel" inputMode="tel" autoComplete="tel" placeholder="01712345678" className="input" value={form.phone} onChange={set("phone")} /></div>
-            <div><label className="label" htmlFor="name">Your name (only needed the first time)</label><input id="name" autoComplete="name" className="input" value={form.name} onChange={set("name")} /></div>
-            {error && <p className="field-error" role="alert">{error}</p>}
-            <button className="btn-primary w-full" disabled={busy}>{busy ? "Sending…" : "Send code"}</button>
-          </form>
-        ) : (
-          <form onSubmit={verify} className="mt-8 space-y-4" noValidate>
-            <div><label className="label" htmlFor="code">6-digit code</label><input id="code" inputMode="numeric" autoComplete="one-time-code" maxLength={6} className="input tracking-widest" value={form.code} onChange={set("code")} autoFocus /></div>
-            {error && <p className="field-error" role="alert">{error}</p>}
-            <button className="btn-primary w-full" disabled={busy}>{busy ? "Checking…" : "Sign in"}</button>
-            <div className="flex justify-between text-sm">
-              <button type="button" className="underline" onClick={() => { setStep("phone"); setError(""); }}>Change number</button>
-              <button type="button" className="underline" disabled={busy} onClick={() => sendCode()}>Send a new code</button>
+          )}
+          <div>
+            <label className="label" htmlFor="password">Password</label>
+            <div className="relative">
+              <input id="password" type={showPassword ? "text" : "password"} autoComplete={mode === "signin" ? "current-password" : "new-password"} className="input pr-11" value={form.password} onChange={set("password")} />
+              <button type="button" onClick={() => setShowPassword((v) => !v)} aria-label={showPassword ? "Hide password" : "Show password"} aria-pressed={showPassword}
+                className="absolute right-1 top-1/2 grid h-9 w-9 -translate-y-1/2 place-items-center rounded-lg text-muted hover:text-foreground">
+                {showPassword ? <EyeOff size={18} /> : <Eye size={18} />}
+              </button>
             </div>
-          </form>
-        )}
+            {mode === "register" && <p className="mt-1 text-xs text-muted">At least 8 characters.</p>}
+          </div>
+          {error && <p className="field-error" role="alert">{error}</p>}
+          <button className="btn-primary w-full" disabled={busy}>{busy ? "Please wait…" : mode === "signin" ? "Sign in" : "Create account"}</button>
+        </form>
+        <p className="mt-6 text-center text-sm text-muted">
+          {mode === "signin"
+            ? <>New here? <button type="button" className="underline" onClick={() => switchMode("register")}>Create an account</button></>
+            : <>Already have an account? <button type="button" className="underline" onClick={() => switchMode("signin")}>Sign in</button></>}
+        </p>
+        <p className="mt-2 text-center text-xs text-muted">You can also order without an account.</p>
       </div>
     </div>
   );
@@ -100,6 +113,7 @@ function Dashboard({ customerId, onSignOut }: { customerId: string; onSignOut: (
   const save = useMutation({
     mutationFn: customersService.save,
     onSuccess: () => { qc.invalidateQueries({ queryKey: ["customers"] }); toast.success("Profile saved"); },
+    onError: (e: Error) => toast.error(e.message),
   });
 
   if (isLoading) return <div className="container-page py-12"><Skeleton className="h-64" /></div>;
@@ -121,7 +135,7 @@ function Dashboard({ customerId, onSignOut }: { customerId: string; onSignOut: (
       </div>
 
       <div className="mt-8">
-        {tab === "orders" && (orders.length === 0 ? <EmptyState title="No orders yet" text="Orders placed with this phone number show up here." href="/shop" cta="Start shopping" /> : (
+        {tab === "orders" && (orders.length === 0 ? <EmptyState title="No orders yet" text="Orders you place while signed in show up here." href="/shop" cta="Start shopping" /> : (
           <ul className="space-y-3">
             {orders.map((o) => (
               <li key={o.id} className="card flex flex-wrap items-center justify-between gap-3 p-4">

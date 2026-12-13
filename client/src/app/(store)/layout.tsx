@@ -6,7 +6,8 @@ import { Footer } from "@/components/storefront/Footer";
 import { Header } from "@/components/storefront/Header";
 import { safe } from "@/lib/safe";
 import { announcementsService } from "@/services/modules/announcements.service";
-
+// Refresh this page from the backend at most once a minute (and never freeze an empty page at build time).
+export const revalidate = 60;
 const STORE_ROUTES = ["/shop", "/categories", "/cart", "/checkout", "/track-order", "/account", "/about", "/contact"];
 
 // Storefront shell. Admin has its own layout, so no admin code ever loads here.

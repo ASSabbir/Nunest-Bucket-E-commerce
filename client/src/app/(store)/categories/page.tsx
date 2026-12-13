@@ -5,7 +5,8 @@ import { StoreNotice } from "@/components/storefront/StoreNotice";
 import { safe } from "@/lib/safe";
 import { stripHtml } from "@/lib/sanitize";
 import { categoriesService } from "@/services/modules/categories.service";
-
+// Refresh this page from the backend at most once a minute (and never freeze an empty page at build time).
+export const revalidate = 60;
 export const metadata: Metadata = { title: "All categories", description: "Socks, watches, shoes, accessories and more.", alternates: { canonical: "/categories" } };
 
 export default async function CategoriesPage() {

@@ -115,11 +115,7 @@ export async function placeOrder(body: PlaceOrderBody, meta: { ip: string; custo
         .onConflictDoUpdate({ target: schema.orderCounters.day, set: { n: sql`${schema.orderCounters.n} + 1` } }).returning({ n: schema.orderCounters.n });
 
       // Link to an account by phone when one exists; optionally remember the address for signed-in customers.
-      let customerId = meta.customerId ?? null;
-      if (!customerId) {
-        const [c] = await tx.select({ id: schema.customers.id }).from(schema.customers).where(eq(schema.customers.phone, phone)).limit(1);
-        customerId = c?.id ?? null;
-      }
+      const customerId = meta.customerId ?? null;
       const address = {
         ...names, divisionId: body.address.divisionId, districtId: body.address.districtId, upazilaId: body.address.upazilaId,
         area: cleanText(body.address.area, 200), fullAddress: cleanText(body.address.fullAddress, 500),

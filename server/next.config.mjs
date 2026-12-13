@@ -12,7 +12,7 @@ const securityHeaders = [
 const nextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
-  output: "standalone",
+  
   serverExternalPackages: ["@node-rs/argon2", "postgres", "ioredis", "sanitize-html", "@aws-sdk/client-s3", "@electric-sql/pglite", "drizzle-orm"],
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];

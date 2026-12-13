@@ -3,12 +3,16 @@ import { apiClient, ApiError } from "../api";
 import type { Customer, OrderAddress } from "@/types";
 
 /**
- * Customers sign in with a one-time code sent by SMS (no passwords to steal).
- *   requestOtp(phone)             -> SMS arrives
- *   verifyOtp(phone, code, name)  -> signed in (the account is created the first time)
+ * Customers sign in with email + password (no SMS code needed).
+ *   register({ name, email, phone, password }) -> account created and signed in
+ *   login(email, password)                      -> signed in
+ * (The SMS-code functions below still exist for later use but are not used by the sign-in screen.)
  */
 export const customersService = {
   list: () => dataAdapter.customers.list(), // admin panel
+
+  register: (input: { name: string; email: string; phone: string; password: string }) => apiClient.post<Customer>("/auth/register", input).then((r) => r.data),
+  login: (email: string, password: string) => apiClient.post<Customer>("/auth/login", { email, password }).then((r) => r.data),
 
   requestOtp: (phone: string) => apiClient.post<{ sent: boolean; resendAfterSec: number }>("/auth/otp/request", { phone }).then((r) => r.data),
   verifyOtp: (phone: string, code: string, name?: string) => apiClient.post<Customer>("/auth/otp/verify", { phone, code, name: name || undefined }).then((r) => r.data),

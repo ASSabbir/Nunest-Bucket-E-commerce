@@ -16,7 +16,8 @@ import { campaignsService } from "@/services/modules/campaigns.service";
 import { categoriesService } from "@/services/modules/categories.service";
 import { productsService } from "@/services/modules/products.service";
 import { slidersService } from "@/services/modules/sliders.service";
-
+// Refresh this page from the backend at most once a minute (and never freeze an empty page at build time).
+export const revalidate = 60;
 export const metadata: Metadata = { title: { absolute: seoDefaults.title }, description: seoDefaults.description, alternates: { canonical: "/" } };
 
 // Server component: loads data on the server so the first paint already has content.

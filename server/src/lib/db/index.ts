@@ -21,12 +21,14 @@ async function create(): Promise<DB> {
     mkdirSync(dir, { recursive: true });
     return drizzle(new PGlite(dir), { schema }) as unknown as DB;
   }
-   const pooled = /:6543\//.test(url) || url.includes("pgbouncer=true");
+  // PgBouncer "transaction" poolers (Supabase port 6543) do not support prepared statements.
+  const pooled = /:6543\//.test(url) || url.includes("pgbouncer=true");
   const client = postgres(url, {
     prepare: !pooled,
-    max: 10, idle_timeout: 20, connect_timeout: 10,
-    // Server-side guard: no single query may run longer than 15s.
-    connection: { statement_timeout: 15000 },
+    // Serverless hosts start many copies of the app: keep each copy's pool small (set DB_POOL_MAX, e.g. 3).
+    max: Number(process.env.DB_POOL_MAX) || 10, idle_timeout: 20, connect_timeout: 10,
+    // Server-side guard: no single query may run longer than 15s (poolers in transaction mode reject this setting).
+    ...(pooled ? {} : { connection: { statement_timeout: 15000 } }),
     onnotice: () => {},
   });
   return drizzlePg(client, { schema }) as unknown as DB;

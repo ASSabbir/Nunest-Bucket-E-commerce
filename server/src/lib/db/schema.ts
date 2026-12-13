@@ -28,13 +28,14 @@ export const customers = pgTable("customers", {
   id: text("id").primaryKey(),
   name: text("name").notNull(),
   phone: text("phone").notNull(), // normalised 01XXXXXXXXX
-  email: text("email"),
+    email: text("email"),
+  passwordHash: text("password_hash"), // null for accounts that only ever used the SMS code
   addresses: jsonb("addresses").$type<OrderAddress[]>().notNull().default([]),
   phoneVerifiedAt: ts("phone_verified_at"),
   disabled: boolean("disabled").notNull().default(false),
   lastLoginAt: ts("last_login_at"),
   createdAt: createdAt(),
-}, (t) => [uniqueIndex("customers_phone_uq").on(t.phone)]);
+}, (t) => [uniqueIndex("customers_phone_uq").on(t.phone), uniqueIndex("customers_email_uq").on(sql`lower(${t.email})`)]);
 
 export const sessions = pgTable("sessions", {
   id: text("id").primaryKey(),

@@ -1,5 +1,5 @@
-import { readFileSync } from "node:fs";
-import path from "node:path";
+import deliveryAreas from "../../../data/delivery-areas.json";
+import locationData from "../../../data/locations/bangladesh.json";
 import type { ZoneId } from "./types";
 
 export interface LocationData {
@@ -7,13 +7,9 @@ export interface LocationData {
   upazilas: Record<string, { id: string; name: string }[]>;
 }
 
-const read = <T>(rel: string): T => JSON.parse(readFileSync(path.join(process.cwd(), rel), "utf8")) as T;
-
-let loc: LocationData | undefined;
-let areas: { inside_dhaka: string[]; dhaka_suburban: string[] } | undefined;
-
-export const locations = (): LocationData => (loc ??= read<LocationData>("data/locations/bangladesh.json"));
-const delivery = () => (areas ??= read<{ inside_dhaka: string[]; dhaka_suburban: string[] }>("data/delivery-areas.json"));
+// The JSON files are bundled into the app at build time, so they also work on serverless hosts like Vercel.
+export const locations = (): LocationData => locationData as LocationData;
+const delivery = () => deliveryAreas as { inside_dhaka: string[]; dhaka_suburban: string[] };
 
 // Delivery fees (the client's initial rates). Change here, no other code needs touching.
 export const deliveryZones: Record<ZoneId, { label: string; charge: number }> = {

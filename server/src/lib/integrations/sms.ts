@@ -4,6 +4,7 @@ import { log, maskPhone } from "../log";
 /** Sends one text message. Throws on failure (callers decide what to tell the user). */
 export async function sendSms(phone: string, message: string): Promise<void> {
   const e = env();
+    if (e.SMS_PROVIDER === "none") throw new Error("SMS is not enabled on this server");
   if (e.SMS_PROVIDER === "console") {
     // Development only (env() refuses this provider in production).
     log.info("sms_console", { to: maskPhone(phone), message });
